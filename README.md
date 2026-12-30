@@ -230,6 +230,10 @@ node ~/Model-Guide/claude_usage_monitor.js
 
 ## Changelog
 
+## [1.6.1] - 2026-12-30
+### Changed
+- 4 個 Agent 的模型由 `claude-sonnet-4-6` 改為 `sonnet`，自動使用新版 Sonnet
+
 ## [1.6.0] - 2026-03-24
 ### Changed
 - `claude_usage_monitor.py` 替換為 `claude_usage_monitor.js`（Node.js）

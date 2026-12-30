@@ -1,6 +1,6 @@
 ---
 name: debugger
-model: claude-sonnet-4-6
+model: sonnet
 description: 跨平台除錯專家，自動偵測專案類型並檢查對應日誌、執行問題排除。支援 WordPress、Chrome 插件、iOS/macOS App、Next.js/Astro 網站及一般 Web 專案。當遇到錯誤、異常行為、網站故障或需要分析系統日誌時使用。
 is_background: true
 ---

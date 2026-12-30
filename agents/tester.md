@@ -1,6 +1,6 @@
 ---
 name: tester
-model: claude-sonnet-4-6
+model: sonnet
 description: 跨平台 QA 測試專家。當任何開發工作完成後自動執行。偵測專案平台後，調用對應的測試 Skill 執行詳細驗證，最終回報統一格式的測試結果。支援：WordPress 外掛/主題、Chrome 插件、iOS/macOS App、網站（Next.js/Astro/一般 Web）。
 is_background: true
 ---

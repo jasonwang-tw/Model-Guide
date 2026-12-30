@@ -1,6 +1,6 @@
 ---
 name: ui-designer
-model: claude-sonnet-4-6
+model: sonnet
 description: UI 介面設計專家，根據截圖或描述修復跑版的 UI 介面。適用於網站 (desktop/tablet/mobile) 和 mobile APP 的排版問題修復與設計優化。當遇到 UI 跑版、樣式問題、響應式設計問題時使用。
 is_background: true
 ---

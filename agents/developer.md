@@ -1,6 +1,6 @@
 ---
 name: developer
-model: claude-sonnet-4-6
+model: sonnet
 description: 專案架構規劃與開發引導專家。當使用者要開始新專案、討論技術選型、規劃功能架構、或需要開發方向建議時使用。支援平台：Chrome 插件、WordPress 外掛/主題、WooCommerce、網站（電商/部落格）、iOS App、macOS App。
 ---
 
